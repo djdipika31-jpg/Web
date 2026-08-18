@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Supermarket Bill Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="bill-container">
+
+        <h1>Supermarket Bill</h1>
+
+        <p>Enter quantity and unit price for three products</p>
+
+        <div class="product">
+
+            <h3>Product 1</h3>
+
+            <label>Quantity</label>
+            <input type="number" id="qty1" min="0">
+
+            <label>Unit Price (₹)</label>
+            <input type="number" id="price1" min="0">
+
+        </div>
+
+        <div class="product">
+
+            <h3>Product 2</h3>
+
+            <label>Quantity</label>
+            <input type="number" id="qty2" min="0">
+
+            <label>Unit Price (₹)</label>
+            <input type="number" id="price2" min="0">
+
+        </div>
+
+        <div class="product">
+
+            <h3>Product 3</h3>
+
+            <label>Quantity</label>
+            <input type="number" id="qty3" min="0">
+
+            <label>Unit Price (₹)</label>
+            <input type="number" id="price3" min="0">
+
+        </div>
+
+        <button onclick="generateBill()">
+            Generate Bill
+        </button>
+
+        <div class="result">
+
+            <p>
+                Total Amount:
+                ₹<span id="total">0.00</span>
+            </p>
+
+            <p>
+                Discount:
+                ₹<span id="discount">0.00</span>
+            </p>
+
+            <p class="final">
+                Final Payable:
+                ₹<span id="finalAmount">0.00</span>
+            </p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Admission Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>🎓 EduVista College</h1>
+    <p>Student Admission Portal - 2026</p>
+</header>
+
+<main>
+    <section class="admission-card">
+        <div class="college-image">
+            <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=900&q=80" alt="College Campus">
+            <div class="image-content">
+                <h2>Begin Your Journey</h2>
+                <p>Join our community and build a bright future.</p>
+            </div>
+        </div>
+
+        <div class="form-section">
+            <h2>Student Admission Form</h2>
+            <p class="intro">Please enter your details carefully.</p>
+
+            <form id="admissionForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fname">First Name</label>
+                        <input type="text" id="fname" name="fname" placeholder="Enter first name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="lname">Last Name</label>
+                        <input type="text" id="lname" name="lname" placeholder="Enter last name" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Gender</label>
+                    <div class="radio-group">
+                        <label><input type="radio" name="gender" value="Male" required> Male</label>
+                        <label><input type="radio" name="gender" value="Female"> Female</label>
+                        <label><input type="radio" name="gender" value="Other"> Other</label>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="dob">Date of Birth</label>
+                        <input type="date" id="dob" name="dob" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Enter phone number" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter email address" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="course">Select Course</label>
+                    <select id="course" name="course" required>
+                        <option value="">-- Select Course --</option>
+                        <option value="Computer Science">Computer Science</option>
+                        <option value="Artificial Intelligence">Artificial Intelligence</option>
+                        <option value="Business Analytics">Business Analytics</option>
+                        <option value="Cyber Security">Cyber Security</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="qualification">Previous Qualification</label>
+                    <input type="text" id="qualification" name="qualification" placeholder="Example: Higher Secondary">
+                </div>
+
+                <div class="form-group">
+                    <label for="marks">Percentage / Marks</label>
+                    <input type="number" id="marks" name="marks" min="0" max="100" placeholder="Enter percentage">
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Address</label>
+                    <textarea id="address" name="address" placeholder="Enter your complete address" required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="photo">Upload Student Photo</label>
+                    <input type="file" id="photo" name="photo" accept="image/*">
+                </div>
+
+                <div class="form-group checkbox">
+                    <label>
+                        <input type="checkbox" required>
+                        I confirm that the information provided is correct.
+                    </label>
+                </div>
+
+                <button type="submit">Submit Application →</button>
+            </form>
+
+            <div id="successMessage" class="success-message">
+                <div class="success-icon">✓</div>
+                <h2>Submitted Successfully!</h2>
+                <p>Your admission application has been submitted successfully.</p>
+                <p>Thank you for choosing EduVista College.</p>
+                <button type="button" onclick="newApplication()">Submit Another Application</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="media-section">
+        <h2>Life at EduVista</h2>
+        <p>Explore our campus and learning environment.</p>
+
+        <div class="media-container">
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80" alt="Students on Campus">
+
+            <video controls>
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                Your browser does not support video.
+            </video>
+
+            <audio controls>
+                <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+                Your browser does not support audio.
+            </audio>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <h3>🎓 EduVista College</h3>
+    <p>Building brighter futures through quality education.</p>
+    <p>© 2026 EduVista College</p>
+</footer>
+
+<script>
+    const form = document.getElementById("admissionForm");
+    const successMessage = document.getElementById("successMessage");
+
+    form.addEventListener("submit", function(event) {
+        event.preventDefault();
+        form.style.display = "none";
+        successMessage.style.display = "block";
+    });
+
+    function newApplication() {
+        form.reset();
+        form.style.display = "block";
+        successMessage.style.display = "none";
+    }
+</script>
+</body>
+</html>
